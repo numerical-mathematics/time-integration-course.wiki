@@ -8,3 +8,5 @@
 - Related to the topic above, it is interesting to explore the **limits of how large stability regions can be** for explicit methods.  See [these](https://link.springer.com/article/10.1007%2FBF01396187?LI=true) [two](https://link.springer.com/article/10.1007%2FBF01396187?LI=true) papers by Jeltsch & Nevanlinna, as well as [this](https://link.springer.com/article/10.1007%2FBF01389633?LI=true) and [this](https://msp.org/camcos/2012/7-2/p04.xhtml).
 - Other **classes of differential equations**, such as delay equations or differential-algebraic equations.
 - **Symplectic methods** and geometric integration -- see the book by Hairer, Lubich, and Wanner.
+- **Use of digital filters for time step control** -- see recent work by Soderlind.
+- **[Deferred correction methods](https://link.springer.com/article/10.1023%2FA%3A1022338906936?LI=true)**
